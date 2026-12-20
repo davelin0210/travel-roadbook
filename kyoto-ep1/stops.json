@@ -1,0 +1,20 @@
+{
+  "stops": [
+    {"id": "kobe-marriott", "name": "神戶萬豪酒店", "lat": 34.6787224, "lon": 135.1797496},
+    {"id": "nijojo", "name": "二條城", "lat": 35.0140076, "lon": 135.7485369},
+    {"id": "daikakuji", "name": "大覺寺", "lat": 35.0277314, "lon": 135.6779813},
+    {"id": "izuju", "name": "いづ重 祇園店", "lat": 35.0048605, "lon": 135.7745035},
+    {"id": "chionin", "name": "知恩院三門", "lat": 35.0056216, "lon": 135.7835389},
+    {"id": "reikanji", "name": "霊鑑寺", "lat": 35.0206922, "lon": 135.7965540},
+    {"id": "kounji", "name": "光雲寺", "lat": 35.0169145, "lon": 135.7951939},
+    {"id": "kyoto-courtyard", "name": "京都站萬怡酒店", "lat": 34.9840, "lon": 135.7625},
+    {"id": "manpukuji", "name": "萬福寺", "lat": 34.9139921, "lon": 135.8068449},
+    {"id": "sanjusangendo", "name": "三十三間堂", "lat": 34.9881723, "lon": 135.7717781},
+    {"id": "chishakuin", "name": "智積院寶物館", "lat": 34.9879622, "lon": 135.7768301},
+    {"id": "hachijo-h2", "name": "京都站八條口 H2", "lat": 34.9835, "lon": 135.7585}
+  ],
+  "days": [
+    {"id": "D1", "stops": ["kobe-marriott", "nijojo", "daikakuji", "izuju", "chionin", "reikanji", "kounji", "kyoto-courtyard", "manpukuji", "kyoto-courtyard"]},
+    {"id": "D2", "stops": ["kyoto-courtyard", "sanjusangendo", "chishakuin", "hachijo-h2"]}
+  ]
+}

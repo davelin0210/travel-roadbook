@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#FAEDED">
+  <meta name="description" content="旅行手記：互動式 3D 紙雕路書。第一集為 2027 年 1 月京都文化之旅。">
+  <title>旅行手記</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FAEDED'/%3E%3Cpath d='M3 25 12 9l5 8 3-4 9 12z' fill='%23603C2C'/%3E%3Cpath d='m12 9 2.6 4.4-2.6-1.6-2.4 1.6z' fill='%23FAEDED'/%3E%3C/svg%3E">
+  <style>
+    :root { color: #603c2c; background: #faeded; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; min-height: 100dvh; }
+    body {
+      font-family: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+      background:
+        radial-gradient(ellipse at 50% 18%, #fdf3f0, #faeded 58%, #f2ddd8);
+      padding: calc(28px + env(safe-area-inset-top, 0px)) max(20px, env(safe-area-inset-right, 0px)) calc(28px + env(safe-area-inset-bottom, 0px)) max(20px, env(safe-area-inset-left, 0px));
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    .brand { display: flex; align-items: center; gap: 12px; font-size: 20px; letter-spacing: .04em; }
+    .brand svg { width: 66px; fill: none; stroke: #603c2c; stroke-width: 1.5; }
+    .rule { height: 0; border-top: 1px solid #603c2c55; margin: 16px 0 28px; position: relative; }
+    .rule:after { content: ""; position: absolute; left: 0; top: 3px; width: 38%; border-top: 1px solid #603c2c33; }
+    .eyebrow { margin: 0 0 10px; font: 500 11px/1.4 Inter, "Noto Sans TC", sans-serif; letter-spacing: .28em; text-transform: uppercase; color: #8b5e4a; }
+    h1 { margin: 0 0 12px; font-weight: 500; font-size: clamp(36px, 8vw, 56px); letter-spacing: -.04em; line-height: 1.1; }
+    .lead { margin: 0 0 28px; font-style: italic; line-height: 1.8; max-width: 34em; }
+    .trip {
+      display: block; text-decoration: none; color: inherit;
+      background: #fbf1ee;
+      border: 1px solid #8b5e4a55;
+      box-shadow: 0 2px 0 #e9d3c9, 0 10px 24px #603c2c14;
+      padding: 22px 22px 20px;
+      border-radius: 4px 18px 10px 8px;
+    }
+    .trip:focus-visible { outline: 2px solid #b91c24; outline-offset: 4px; }
+    .trip small { display: block; font: 500 11px/1.4 Inter, "Noto Sans TC", sans-serif; letter-spacing: .18em; color: #8b5e4a; margin-bottom: 8px; }
+    .trip strong { display: block; font-size: clamp(22px, 5vw, 30px); font-weight: 500; letter-spacing: -.03em; }
+    .trip span { display: block; margin-top: 8px; font-size: 14px; line-height: 1.7; }
+    .note { margin: 28px 0 0; font-size: 13px; line-height: 1.8; color: #8b5e4a; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">
+      <svg viewBox="0 0 80 36" aria-hidden="true"><path d="M2 32 23 12 32 23 45 2 78 32M17 27l6-15 4 13M35 20 45 2 51 23 45 17 41 26"/></svg>
+      <span>旅行手記</span>
+    </div>
+    <div class="rule"></div>
+    <p class="eyebrow">紙雕路書</p>
+    <h1>冬季旅圖</h1>
+    <p class="lead">把每一趟排好的行程，做成可以旋轉、點選站點的紙雕地圖。之後的旅程會以同樣方式，一篇一篇收在這裡。</p>
+    <a class="trip" href="./kyoto-ep1/">
+      <small>2027 年 1 月</small>
+      <strong>2027 年 1 月｜EP1 京都文化之旅</strong>
+      <span>1/16–1/17 兩天一夜・神戶與京都冬季文化十二站</span>
+    </a>
+    <p class="note">方位真實，距離已壓縮，比例不按真實。</p>
+  </main>
+</body>
+</html>
